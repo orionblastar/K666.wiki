@@ -9,3 +9,5 @@ Donations to the Bitcoin address will help pay for a VPS hosting fee or get a be
 Our goal is to create a better discussion forum where Scoop/Kuro5hin and Reddit and Slashdot and others have failed.
 
 This is open source Django/Python software that powers http://kr5ddit.com and once finished other people can host their own.
+
+In a goal to make FreeK666 more like Scoop/Kuro5hin we are using CSS and other things to make it look like the old system which was mobile friendly. We uploaded the last known Kuro5hin diary snapshot here: https://archive.org/details/kuro5hinjuly222015diaries It is not everything but contains enough files to recreate the Kuro5hin look and feel for FreeK666 so users are able to use the same UI and on mobile devices as well.
